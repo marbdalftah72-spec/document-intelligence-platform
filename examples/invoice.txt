@@ -1,0 +1,12 @@
+Invoice INV-1042
+
+Bill to: Northwind Traders
+Invoice date: 2026-01-10
+Due date: 2026-02-09
+
+Subtotal: $1,150.00
+Tax: $100.00
+Amount due: $1,250.00
+
+Total payment is due within 30 days. Please reference INV-1042 with your
+payment and send confirmation to billing@example.com.

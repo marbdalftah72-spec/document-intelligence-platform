@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "document-intelligence-platform"
+version = "1.0.0"
+description = "Document ingestion, classification, extraction, search, workflow and reporting platform (stdlib only)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ammar — AI Engineer" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+document-intelligence = "document_intelligence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
