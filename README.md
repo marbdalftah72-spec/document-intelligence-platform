@@ -31,7 +31,7 @@ structured, searchable, reviewable knowledge.
 ## Quick start
 
 ```bash
-cd project22-document-intelligence-platform
+cd document-intelligence-platform
 PYTHONPATH=src python3 -m document_intelligence demo
 ```
 
